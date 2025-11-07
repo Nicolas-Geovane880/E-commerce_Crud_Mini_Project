@@ -1,0 +1,16 @@
+package E_Commerce.EcommerceTest.entity;
+
+import E_Commerce.EcommerceTest.repository.UserRepository;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.CommandLineRunner;
+import org.springframework.stereotype.Component;
+
+@Component
+public class CategoryDataLoader implements CommandLineRunner {
+
+
+    @Override
+    public void run(String... args) throws Exception {
+
+    }
+}
